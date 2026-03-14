@@ -73,18 +73,3 @@ Run the provided shell script to verify the core requirements against the live A
 
 Bash
 ./evaluator.sh
-
-### The Final Step: Git Submission
-The instructions state your final submission must be a "Git repository containing all your source code and required configuration files".
-
-Run these final commands in your terminal to package it all up into a Git repository:
-
-```bash
-# Initialize the repository
-git init
-
-# Add all your files
-git add .
-
-# Commit your absolute masterpiece
-git commit -m "Initial commit: Complete AI Sales Query Agent with MCP and Docker"
