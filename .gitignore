@@ -1,0 +1,19 @@
+# Environments
+.env
+.venv/
+venv/
+
+# Python artifacts
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Testing
+.pytest_cache/
+
+# OS generated files
+.DS_Store
+
+# We specifically DO NOT ignore data/sales.db because the 
+# Submission Artifacts Checklist explicitly requires it.
